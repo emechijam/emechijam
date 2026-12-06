@@ -1,6 +1,6 @@
 ### Emenike Chinenye James (`@emechijam`)
 
-Full-stack developer, Figma UI/UX designer, and Electronics & Computer Engineering student in Umuahia, Nigeria. Chief Engineer at **[Materialless Creations](https://github.com/Materialless-Creations)**.
+Full-stack developer and Figma UI/UX designer with an Electronics & Computer Engineering background in Umuahia, Nigeria. Chief Engineer at **[Materialless Creations](https://github.com/Materialless-Creations)**.
 
 > *I design products in Figma and build them end to end.*
 
